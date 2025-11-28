@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: "Philosopher", sans-serif;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+header {
+  background: black;
+  padding: 15px;
+  border-bottom: 2px solid crimson;
+}
+
+h1 {
+  font-family: "Michroma", sans-serif;
+  color: crimson;
+  margin: 5px;
+}
+
+header p {
+  color: silver;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: crimson;
+}
+
+.img {
+  background: url("./desktop-wallpaper-most-viewed-fitness-fitness-couple-thumbnail.jpg") no-repeat center;
+  background-size: cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imgDiv{
+  background-color: #3333336e;
+  padding: 12px;
+  border-radius: 8%;
+
+}
+
+.btn {
+  display: inline-block;
+  background: crimson;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+main {
+  padding: 30px;
+}
+
+.features, .plans {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.features div, .plan {
+  background: #1c1c1c;
+  padding: 15px;
+  border-radius: 8px;
+  width: 200px;
+  border: 1px solid #333;
+}
+
+footer {
+  background: black;
+  padding: 2px;
+  margin-top: 5px;
+  border-top: 2px solid crimson;
+}
+
+#reg{
+  background: rgba(66, 64, 64, 0.215);
+  padding: 20px;
+}
